@@ -1,0 +1,9 @@
+a = 3<5    # comparison operator
+print (a)  # print function
+
+a = 5!=5 
+b = 2<4
+
+print (a and b) # applying logic of truth table 
+print (not a)   # applying logic of not operator which flip the value 
+
